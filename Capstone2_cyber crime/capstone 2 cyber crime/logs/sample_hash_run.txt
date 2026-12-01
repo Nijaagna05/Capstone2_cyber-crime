@@ -1,0 +1,5 @@
+SYNTHETIC DEMONSTRATION LOG
+Command: python3 scripts/hash_verify.py evidence/disk_image/simulated_disk_image.txt
+SHA-256: c1f8d146793b6923fae151730bc382992e6caa72cb9a131778130301eddacb44
+Status: Hash calculated successfully for the included text fixture.
+Caution: This is not an acquisition log and the input is not a forensic disk image.

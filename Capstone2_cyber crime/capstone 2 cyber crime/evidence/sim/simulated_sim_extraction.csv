@@ -1,0 +1,6 @@
+artifact_id,type,timestamp_or_name,value,data_status
+SIM001,CONTACT,Aarav Demo,+91-90000-00001,SIMULATED
+SIM002,CONTACT,Mira Sample,+91-90000-00002,SIMULATED
+SIM003,SMS,2026-11-18 10:15,Demo: evidence transfer received,SIMULATED
+SIM004,SMS,2026-11-18 10:22,Demo: please preserve the device,SIMULATED
+SIM005,CALL_LOG,2026-11-18 10:30,Outgoing call - 00:42,SIMULATED

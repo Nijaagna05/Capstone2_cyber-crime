@@ -1,0 +1,4 @@
+CASE ECLIPSE - SYNTHETIC TRAINING IMAGE
+This is a text fixture, NOT a bit-for-bit forensic disk image.
+Simulated artifact: deleted_message_draft.txt
+Simulated note: meeting at 18:30; no real person or event.

@@ -1,0 +1,6 @@
+evidence_id,item,source,sha256,format,status,timestamp_utc,recovered_by,notes
+EV-001,recovered_contacts.txt,synthetic training fixture,401b35c430e29f747d40f4933103376404c801eeb8e1b9e3e296db9e32d94de2,TXT,SIMULATED_RECOVERED,2026-12-01T00:00:00Z,fixture generator,Not recovered from a real device
+EV-002,recovered_message.txt,synthetic training fixture,b9a19cc8d9cebeb907714cee09b9ced38cdf4aca1c9801b8715773fdd6919233,TXT,SIMULATED_RECOVERED,2026-12-01T00:00:00Z,fixture generator,Not recovered from a real device
+EV-003,recovered_note.txt,synthetic training fixture,2b6deb0b7ad4576f5eb55fdcfb5eed8b5a646c7f9a5da4def39bf1f868543b00,TXT,SIMULATED_RECOVERED,2026-12-01T00:00:00Z,fixture generator,Not recovered from a real device
+EV-004,simulated_disk_image.txt,evidence/disk_image,c1f8d146793b6923fae151730bc382992e6caa72cb9a131778130301eddacb44,TXT,SIMULATED_FIXTURE,2026-12-01T00:00:00Z,fixture generator,Not a physical disk acquisition
+EV-005,simulated_sim_extraction.csv,evidence/sim,ffaccde30746b8ddf90af3532ad8a267687fb0392c3d4d656b9b598e0f3a9a8d,CSV,SIMULATED_EXTRACTION,2026-12-01T00:00:00Z,fixture generator,Not extracted from a physical SIM
